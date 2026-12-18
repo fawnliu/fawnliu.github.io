@@ -1,359 +1,254 @@
 <!doctype html>
-
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
-    <meta charset="utf-8"> 
-    <title>Fang LIU, CS</title>
-    <!-- <meta property="og:locale" content="en-US">
-    <meta property="og:site_name" content="Your Name / Site Title">
-    <meta property="og:title" content="academicpages is a ready-to-fork GitHub Pages template for academic personal websites">
-    <link rel="canonical" href="https://academicpages.github.io/">
-    <meta property="og:url" content="https://academicpages.github.io/">
-    <meta property="og:description" content="About me"> -->
-    <!-- <script type="application/ld+json"> 
-      { "@context" : "http://schema.org", "@type" : "Person", "name" : "Your Name", "url" : "https://academicpages.github.io", "sameAs" : null } 
-    </script> -->
-    <!-- <link href="https://academicpages.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="Your Name / Site Title Feed"> -->
-    <meta name="HandheldFriendly" content="True"><meta name="MobileOptimized" content="320">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>
-      document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
-    </script>
-    <link rel="icon" href="img/3d.svg">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" href="assets/css/academicons.css"/>
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-MoRNloxbStBcD8z3M/2BmnT+rg4IsMxPkXaGh2zD6LGNNFE80W3onsAhRcMAMrSoyWL9xD7Ert0men7vR8LUZg==" crossorigin="anonymous">
-    <style>
-    /* Custom social media icon colors */
-    .author__urls.social-icons .fa-linkedin { color: #0077b5; } /* LinkedIn blue */
-    .author__urls.social-icons .ai-google-scholar { color: #4285f4; } /* Google blue */
-    .author__urls.social-icons .fa-twitter { color: #1da1f2; } /* Twitter blue */
-    </style>
-    <meta http-equiv="cleartype" content="on">
-
-    <!-- <link rel="stylesheet" href="https://academicpages.github.io/assets/css/academicons.css"/> -->
-    <!-- <script type="text/x-mathjax-config">
-      MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } });
-    </script>
-    <script type="text/x-mathjax-config">
-      MathJax.Hub.Config({ tex2jax: { inlineMath: [ ['$','$'], ["\\(","\\)"] ], processEscapes: true } });
-    </script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script> -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fang LIU | City University of Hong Kong</title>
+    <meta name="description" content="Fang LIU is a third-year Ph.D. candidate at City University of Hong Kong researching streaming video understanding and vision-language models.">
+    <link rel="icon" href="img/3d.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/home.js"></script>
   </head>
-  
-  <body>
-    <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
-      <div class="container">
-        <div class="collapse navbar-collapse text-right" id="navbarNav">
-          <ul class="navbar-nav ml-auto flex-nowrap">
-            <li class="nav-item ">
-              <a class="nav-link" href="#top">
-                Home
-              </a>
-            </li>
-            <!-- Other pages -->
-            <!-- <li class="nav-item ">
-              <a class="nav-link" href="#News">
-                News
-              </a>
-            </li> -->
-            <li class="nav-item ">
-              <a class="nav-link" href="#Publications">
-                Publications
-              </a>
-            </li>
-            <li class="nav-item ">
-              <a class="nav-link" href="#Services">
-                Services
-              </a>
-            </li>
-            <li class="nav-item ">
-              <a class="nav-link" href="#Awards">
-                Awards
-              </a>
-            </li>
-          </ul>
+
+  <body id="top">
+    <header class="site-header">
+      <nav class="container" aria-label="Main">
+        <a class="brand" href="#top">Fang LIU</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="navigation">
+          <i class="icon bars" aria-hidden="true"></i> Menu
+        </button>
+        <div id="navigation">
+          <a href="#top" aria-current="location">Home</a>
+          <a href="#News">News</a>
+          <a href="publications/" data-section="#Publications">Publications</a>
+          <a href="#Services">Services</a>
+          <a href="#Awards">Awards</a>
+          <a href="showcase/">Showcase</a>
         </div>
-      </div>
-    </nav>
-    
-    <div id="main" role="main">
-      <div class="sidebar sticky">
-        <div itemscope itemtype="http://schema.org/Person">
-          <div class="author__avatar"> <img src="img/profile.png" class="author__avatar" alt="Fang LIU"></div>
-          <div class="author__content">
-            <h3 class="author__name">Fang LIU</h3>
-            <p class="author__bio">Ph.D. Candidate @<a href="https://www.cityu.edu.hk/" target="_blank">CityU</a></p>
+      </nav>
+    </header>
+
+    <main class="container home">
+      <aside class="card profile" aria-label="Profile">
+        <img class="portrait" src="img/home/fang-liu.webp" width="660" height="660" alt="Fang LIU">
+        <div class="identity">
+          <h1>Fang LIU</h1>
+          <p>Third-Year Ph.D. Candidate</p>
+          <p><a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener">City University of Hong Kong</a></p>
+        </div>
+        <div class="contact">
+          <a class="email" href="mailto:fawnliu2333@gmail.com">fawnliu2333@gmail.com</a>
+          <div class="social">
+            <a href="https://scholar.google.com/citations?user=cBFup5QAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M0 9 12 0l12 9-4 3a9 9 0 0 0-16 0Z"/><circle cx="12" cy="17" r="7"/></svg></a>
+            <a href="https://github.com/fawnliu" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="icon github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/fang-liu-573476311/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="icon linkedin" aria-hidden="true"></i></a>
+            <a href="https://x.com/fang_lauu" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M1 1h7l5.5 7.4L20 1h2.3l-7.7 8.9L23.9 23h-7l-6.1-8.4L3.5 23H1.1l8.6-9.9L1 1zm3.4 1.7 13.4 18.6h2.7L7.1 2.7z"/>
+              </svg>
+            </a>
           </div>
-          <div class="author__urls-wrapper">
-            <ul class="author__urls social-icons">
-              <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i>Hong Kong</li>
-              <li><a href="mailto:fawnliu2333@gmail.com"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i>fawnliu2333@gmail.com</a></li>
-              <li><a href="https://github.com/fawnliu" target="_blank"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/fang-liu-573476311/" target="_blank"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
-              <li><a href="https://scholar.google.com/citations?user=cBFup5QAAAAJ&hl=en"><i class="ai ai-fw ai-google-scholar"></i> Google Scholar</a></li>
-              <li><a href="https://x.com/fang_lauu" target="_blank"><i class="fab fa-fw fa-twitter"></i> Twitter</a></li>
+        </div>
+      </aside>
+
+      <div class="content">
+        <section class="card about">
+          <h2>About Me</h2>
+          <p>
+            I am a third-year Ph.D. candidate at <a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener">City University of Hong Kong</a>, advised by
+            <a href="https://www.cs.cityu.edu.hk/~rynson/" target="_blank" rel="noopener">Prof.&nbsp;Rynson W. H. Lau</a> and
+            <a href="https://scholar.google.com/citations?user=C2iR3xUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof.&nbsp;Gerhard Hancke</a>.
+            I received my master's degree from <a href="https://www.dlut.edu.cn/" target="_blank" rel="noopener">Dalian University of Technology</a>
+            under the supervision of <a href="https://scholar.google.com.hk/citations?user=XGPdQbIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Prof.&nbsp;Lihe Zhang</a>.
+          </p>
+          <p>
+            I work on <strong>vision and language understanding</strong>, with a focus on <strong>streaming video understanding</strong>. I study how models remember earlier events, guide people through tasks in real time, and locate objects in 3D scenes from language descriptions.
+          </p>
+        </section>
+
+        <section id="News" class="card">
+          <div class="section-heading">
+            <h2><i class="icon rss" aria-hidden="true"></i> News</h2>
+          </div>
+          <div class="updates">
+            <div class="year">
+              <h3>2026</h3>
+              <ul>
+                <li><span>Two papers were accepted at <strong>ICLR</strong>.</span><time datetime="2026-12">Dec</time></li>
+                <li><span><a href="#guideme">GuideMe</a> was accepted at <strong>ECCV 2026</strong>.</span><time datetime="2026-06">Jun</time></li>
+                <li><span><a href="#gensplat">GenSplat</a> was accepted at <strong>CVPR 2026</strong>.</span><time datetime="2026-02">Feb</time></li>
               </ul>
+            </div>
+            <div class="year">
+              <h3>2025</h3>
+              <ul>
+                <li><span><a href="publications/#shape-for-motion">Shape-for-Motion</a> was accepted at <strong>SIGGRAPH Asia 2025</strong>.</span><time datetime="2025-08">Aug</time></li>
+                <li><span><a href="#lgsor">Language-Guided Salient Object Ranking</a> was accepted at <strong>CVPR 2025</strong>.</span><time datetime="2025-02">Feb</time></li>
+              </ul>
+            </div>
+            <div class="year">
+              <h3>2024</h3>
+              <ul>
+                <li><span><a href="publications/#diff-plugin">Diff-Plugin</a> was accepted at <strong>CVPR 2024</strong>.</span><time datetime="2024-02">Feb</time></li>
+              </ul>
+            </div>
+            <div class="year">
+              <h3>2023</h3>
+              <ul>
+                <li><span>Two papers were accepted at <strong>AAAI 2024</strong>.</span><time datetime="2023-12">Dec</time></li>
+                <li><span><a href="#tris">Referring Image Segmentation Using Text Supervision</a> was accepted at <strong>ICCV 2023</strong>.</span><time datetime="2023-07">Jul</time></li>
+              </ul>
+            </div>
           </div>
-        </div>
-      </div>
-      
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        <!-- <meta itemprop="headline" content="academicpages is a ready-to-fork GitHub Pages template for academic personal websites">
-        <meta itemprop="description" content="About me"> -->
-        <div class="page__inner-wrap">
-          <!-- <header><h1 class="page__title" itemprop="headline">academicpages is a ready-to-fork GitHub Pages template for academic personal websites</h1></header>   -->
-          <section class="page__content" itemprop="text" >
-            <!-- <h3 id="Biography">Biography</h3> -->
-            <p></p>
-            <p>I am a second-year Ph.D. student at <a href="https://www.cityu.edu.hk/" target="_blank">City University of Hong Kong</a>, supervised by 
-              <a href="https://www.cs.cityu.edu.hk/~rynson/" target="_blank">Prof. Rynson W.H. Lau</a> and 
-              <a href="https://scholar.google.com/citations?user=C2iR3xUAAAAJ&hl=en">Prof. Gerhard Hancke</a>. 
-            Previously, I obtained my master's degree from <a href="https://www.dlut.edu.cn/" target="_blank">Dalian University of Technology</a>, under the supervision of <a href="https://scholar.google.com.hk/citations?user=XGPdQbIAAAAJ&hl=zh-CN" target="_blank">Prof. Lihe Zhang</a>.
-            My research interests lie in vision and language understanding.</p>
-            
-            <h5 id="News">News</h5>
-            <ul>
-              <li>[2026.06] One paper was accepted by ECCV 2026.</li>
-              <li>[2026.02] One paper was accepted by CVPR 2026.</li>
-              <li>[2025.08] One paper was accepted to SIGGRAPH Asia 2025.</li>
-              <li>[2025.02] One paper was accepted by CVPR 2025.</li>
-              <li>[2024.02] One paper was accepted by CVPR 2024.</li>
-              <li>[2023.12] Two papers were accepted by AAAI 2024.</li>
-              <li>[2023.07] One paper was accepted by ICCV 2023.</li>
-            </ul>
+        </section>
 
-            <h5 id="Publications">Publications</h5>
-            <!-- Add your publications here -->
+        <section id="Publications" class="card">
+          <div class="section-heading">
+            <h2>
+              <svg class="star" width="18" height="16" viewBox="0 0 18 16" aria-hidden="true" fill="currentColor">
+                <path d="M8.1.6a1 1 0 0 1 1.8 0L12 4.8l4.5.7a1 1 0 0 1 .6 1.7l-3.3 3.2.8 4.4a1 1 0 0 1-1.5 1L9 13.7l-4.1 2.1a1 1 0 0 1-1.5-1l.8-4.4L.9 7.2a1 1 0 0 1 .6-1.7L6 4.8Z"/>
+              </svg>
+              Selected Publications <a href="publications/">(view all <i class="icon arrow" aria-hidden="true"></i>)</a>
+            </h2>
+          </div>
 
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/ECCV26/benchmark.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Jinpeng Chen, Ke Xu, Yuhao Liu, Huankang Guan, Xudong Lu, Bo Yang, Gerhard Hancke, Rui Liu, Rynson W. H. Lau
-                  <br>
-                  European Conference on Computer Vision (ECCV), 2026
-                  <br>
-                  <a href="https://arxiv.org/abs/2607.02991" target="_blank">[Paper]</a>
-                  <a href="https://github.com/fawnliu/GuideMe" target="_blank">[Code]</a>
-                  <a href="project/guideme/index.html" target="_blank">[Project]</a>
-                </p>
+          <article id="guideme" class="publication">
+            <a class="preview" href="project/guideme/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/guideme.webp" width="792" height="480" alt="Measuring ingredients during a cooking task in GuideMe">
+            </a>
+            <div>
+              <h3><a href="project/guideme/index.html" target="_blank" rel="noopener">GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Jinpeng Chen, Ke Xu, Yuhao Liu, Huankang Guan, Xudong Lu, Yang Bo, Gerhard Hancke, Rui Liu, Rynson W. H. Lau</p>
+              <p class="venue"><i>European Conference on Computer Vision (ECCV)</i> 2026</p>
+              <p class="summary">When should an assistant explain the next step, correct a mistake, or stay silent? GuideMe pairs 2,458 videos with 47,775 interactions across four domains to test whether models offer the right guidance at the right moment.</p>
+              <div class="resources">
+                <a href="https://arxiv.org/abs/2607.02991" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/GuideMe" target="_blank" rel="noopener">[Code]</a>
+                <a href="project/guideme/index.html" target="_blank" rel="noopener">[Project]</a>
               </div>
             </div>
+          </article>
 
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/CVPR26/pipeline.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Yuhao Liu, Ke Xu, Gerhard Hancke, Rynson W. H. Lau
-                  <br>
-                  Conference on Computer Vision and Pattern Recognition (CVPR), 2026
-                  <br>
-                  <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_GenSplat_Bridging_the_Generalization_Gap_in_3DGS_Language_Comprehension_CVPR_2026_paper.pdf" target="_blank">[Paper]</a>
-                  <a href="https://github.com/fawnliu/GenSplat" target="_blank">[Code]</a>
-                  <a href="project/gensplat/index.html" target="_blank">[Project]</a>
-                </p>
+          <article id="gensplat" class="publication">
+            <a class="preview" href="project/gensplat/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/gensplat.webp" width="792" height="480" alt="A chair identified from a description in a 3D scene">
+            </a>
+            <div>
+              <h3><a href="project/gensplat/index.html" target="_blank" rel="noopener">GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Yuhao Liu, Ke Xu, Gerhard Petrus Hancke, Rynson W. H. Lau</p>
+              <p class="venue"><i>Conference on Computer Vision and Pattern Recognition (CVPR)</i> 2026</p>
+              <p class="summary">GenSplat connects 3D Gaussians to object categories, individual objects and descriptions in everyday language. It uses scene geometry to select informative views, helping the model locate a target in a previously unseen 3D scene.</p>
+              <div class="resources">
+                <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_GenSplat_Bridging_the_Generalization_Gap_in_3DGS_Language_Comprehension_CVPR_2026_paper.pdf" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/GenSplat" target="_blank" rel="noopener">[Code]</a>
+                <a href="project/gensplat/index.html" target="_blank" rel="noopener">[Project]</a>
               </div>
             </div>
+          </article>
 
-            <!-- Non-first-author publication hidden:
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <video src="img/shape-for-motion.mov" controls autoplay muted loop style="width: 100%; height: auto;" align="left"></video>
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Shape-for-Motion: Precise and Consistent Video Editing with 3D Proxy</h6>
-                <p style="font-size:16px;">
-                  Yuhao Liu, Tengfei Wang, <b>Fang Liu</b>, Zhenwei Wang, Rynson Lau
-                  <br>
-                  Proc. ACM SIGGRAPH Asia, 2025
-                  <br>
-                  <a href="https://arxiv.org/abs/2506.22432" target="_blank">[Paper]</a>
-                  <a href="https://github.com/yuhaoliu7456/Shape-for-Motion" target="_blank">[Code]</a>
-                  <a href="https://shapeformotion.github.io/" target="_blank">[Project]</a>
-                </p>
+          <article id="lgsor" class="publication">
+            <a class="preview" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Language-Guided_Salient_Object_Ranking_CVPR_2025_paper.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/lgsor.webp" width="792" height="289" alt="Table tennis scene and language-guided saliency ranking" loading="lazy">
+            </a>
+            <div>
+              <h3><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Language-Guided_Salient_Object_Ranking_CVPR_2025_paper.pdf" target="_blank" rel="noopener">Language-Guided Salient Object Ranking</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Yuhao Liu, Ke Xu, Shuquan Ye, Gerhard Petrus Hancke, Rynson W. H. Lau</p>
+              <p class="venue"><i>Conference on Computer Vision and Pattern Recognition (CVPR)</i> 2025</p>
+              <p class="summary">The order in which a model describes objects offers a clue to what people notice first. LG-SOR combines that order, the relationships between objects and visual features to rank objects by salience.</p>
+              <div class="resources">
+                <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Language-Guided_Salient_Object_Ranking_CVPR_2025_paper.pdf" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/LGSOR" target="_blank" rel="noopener">[Code]</a>
+                <a href="https://1drv.ms/f/c/5ceac445cfe98955/IgBLCBuVCihvQLgDur-HBnlzAW4WFJfMum7FFQciDQQsH28?e=x4NZqN" target="_blank" rel="noopener">[Results]</a>
               </div>
             </div>
-            -->
-            
-            <!-- <div style="width:100%; display: flex; justify-content: center; align-items: center; background-color: #fff3cd; padding: 20px; padding-bottom: 20px; margin-bottom: 20px;"> -->
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/CVPR25/cvpr25-LGSOR-1.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Language-Guided Salient Object Ranking</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Yuhao Liu, Ke Xu, Shuquan Ye, Gerhard Hancke, Rynson W. H. Lau
-                  <br>
-                  Conference on Computer Vision and Pattern Recognition (CVPR), 2025
-                  <br>
-                  <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Language-Guided_Salient_Object_Ranking_CVPR_2025_paper.pdf" target="_blank">[Paper]</a>
-                  <!-- <a href="" target="_blank">[Project]</a> -->
-                  <a href="https://github.com/fawnliu/LGSOR" target="_blank">[Code]</a>
-                  <a href="https://1drv.ms/f/c/5ceac445cfe98955/IgBLCBuVCihvQLgDur-HBnlzAW4WFJfMum7FFQciDQQsH28?e=x4NZqN" target="_blank">[Results]</a>
-                </p>
+          </article>
+
+          <article id="vgsd" class="publication">
+            <a class="preview" href="https://ojs.aaai.org/index.php/AAAI/article/view/28148" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/vgsd.webp" width="792" height="427" alt="Multi-view reflection analysis for detecting glass in video" loading="lazy">
+            </a>
+            <div>
+              <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/28148" target="_blank" rel="noopener">Multi-view Dynamic Reflection Prior for Video Glass Surface Detection</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Yuhao Liu, Jiaying Lin, Ke Xu, Rynson W. H. Lau</p>
+              <p class="venue"><i>Association for the Advancement of Artificial Intelligence (AAAI)</i> 2024</p>
+              <p class="summary">Reflections shift as a camera moves. VGSD-Net uses those changes across frames to detect glass surfaces, and the accompanying VGSD-D dataset provides pixel-level glass masks for 19,166 frames from 297 videos.</p>
+              <div class="resources">
+                <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28148" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/VGSD" target="_blank" rel="noopener">[Code]</a>
               </div>
             </div>
-            <!-- </div> -->
+          </article>
 
-
-            <!-- Non-first-author publication hidden:
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/CVPR24/cvpr2024_diffplugin.jpg" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Diff-Plugin: Revitalizing Details for Diffusion-based Low-level Tasks</h6>
-                <p style="font-size:16px;">
-                  Yuhao Liu, Zhanghan Ke, <b>Fang Liu</b>, Nanxuan Zhao, Rynson W. H. Lau
-                  <br>
-                  Conference on Computer Vision and Pattern Recognition (CVPR), 2024
-                  <br>
-                  <a href="https://arxiv.org/abs/2403.00644" target="_blank">[Paper]</a>
-                  <a href="https://github.com/yuhaoliu7456/Diff-Plugin" target="_blank">[Code]</a>
-                  <a href="https://yuhaoliu7456.github.io/Diff-Plugin/" target="_blank">[Project]</a>
-                </p>
+          <article id="tris" class="publication">
+            <a class="preview" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/tris.webp" width="792" height="280" alt="Text-supervised segmentation architecture" loading="lazy">
+            </a>
+            <div>
+              <h3><a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.pdf" target="_blank" rel="noopener">Referring Image Segmentation Using Text Supervision</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Yuhao Liu, Yuqiu Kong, Ke Xu, Lihe Zhang, Baocai Yin, Gerhard Hancke, Rynson Lau</p>
+              <p class="venue"><i>International Conference on Computer Vision (ICCV)</i> 2023</p>
+              <p class="summary">TRIS learns to locate a target by distinguishing descriptions of an image from descriptions of other images. It suppresses background responses and uses the resulting maps to train a segmentation model without annotated boxes or masks.</p>
+              <div class="resources">
+                <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.pdf" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/tris" target="_blank" rel="noopener">[Code]</a>
               </div>
             </div>
-            -->
+          </article>
 
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/aaai/aaai24_god.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Multi-view Dynamic Reflection Prior for Video Glass Surface Detection</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Yuhao Liu, Jiaying Lin, Ke Xu, Rynson W. H. Lau
-                  <br>
-                  Association for the Advancement of Artificial Intelligence (AAAI), 2024
-                  <br>
-                  <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28148" target="_blank">[Paper]</a><a href="https://github.com/fawnliu/VGSD" target="_blank">[Code]</a>
-                </p>
-              </div>
-            </div>
-
-            <!-- Non-first-author publication hidden:
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/aaai/aaai24_shadow.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Recasting Regional Lighting for Shadow Removal</h6>
-                <p style="font-size:16px;">
-                  Yuhao Liu, Zhanghan Ke, Ke Xu, <b>Fang Liu</b>, Zhenwei Wang, Rynson W. H. Lau
-                  <br>
-                  Association for the Advancement of Artificial Intelligence (AAAI), 2024
-                  <br>
-                  <a href="https://arxiv.org/abs/2402.00341" target="_blank">[Paper]</a><a href="https://github.com/yuhaoliu7456/RRL-Net" target="_blank">[Code]</a>
-                </p>
+          <article id="referring" class="publication">
+            <a class="preview" href="https://www.sciencedirect.com/science/article/abs/pii/S0925231222015119" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/home/referring.webp" width="792" height="335" alt="Local and global transformer branches for referring image segmentation" loading="lazy">
+            </a>
+            <div>
+              <h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231222015119" target="_blank" rel="noopener">Local-global coordination with transformers for referring image segmentation</a></h3>
+              <p class="authors"><strong>Fang Liu</strong>, Yuqiu Kong, Lihe Zhang, Guang Feng, Baocai Yin</p>
+              <p class="venue"><i>Neurocomputing</i> 2023</p>
+              <p class="summary">To segment an object described in words, the model combines fine local details with context from the whole image. It integrates language features at multiple stages of a transformer and combines features across resolutions to predict a pixel-level mask.</p>
+              <div class="resources">
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231222015119" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/fawnliu/Referring_transformer" target="_blank" rel="noopener">[Code]</a>
               </div>
             </div>
-            -->
+          </article>
+          <a class="all-publications" href="publications/">All publications <i class="icon arrow" aria-hidden="true"></i></a>
+        </section>
 
-
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/iccv23/pipeline.png" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Referring Image Segmentation Using Text Supervision</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Yuhao Liu, Yuqiu Kong, Ke Xu, Lihe Zhang, Baocai Yin, Gerhard Hancke, Rynson W. H. Lau
-                  <br>
-                  International Conference on Computer Vision (ICCV), 2023
-                  <br>
-                  <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Referring_Image_Segmentation_Using_Text_Supervision_ICCV_2023_paper.pdf" target="_blank">[Paper]</a><a href="https://github.com/fawnliu/tris" target="_blank">[Code]</a>
-                </p>
-              </div>
-            </div>
-
-
-            <div style="width:100%; display: flex; padding-bottom: 20px;">
-              <div style="flex: 1 ">
-                <img src="img/computing/referring.jpg" align="left">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Local-global coordination with transformers for referring image segmentation</h6>
-                <p style="font-size:16px;">
-                  <b>Fang Liu</b>, Yuqiu Kong, Lihe Zhang, Guang Feng, Baocai Yin
-                  <br>
-                  Neurocomputing, 2023
-                  <br>
-                  <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231222015119" target="_blank">[Paper]</a><a href="https://github.com/fawnliu/Referring_transformer" target="_blank">[Code]</a>
-                </p>
-              </div>
-            </div>
-
-            <h5 id="Services">Academic Services</h5>
-            <ul>
-              <li>Conference Reviewer: CVPR, ICCV, ECCV, AAAI, NeurIPS</li>
-              <!-- <li>Journal Reviewer: Pattern Recognition, Neurocomputing, IEEE TNNLS</li> -->
-            </ul>
-
-            <h5 id="Awards">Awards</h5>
-            <p>
-              China National Scholarship, 2018
-            </p>
-
+        <div class="card credentials">
+          <section id="Services">
+            <h2>Academic Services</h2>
+            <p>Conference reviewer for CVPR, ICCV, ECCV, AAAI and NeurIPS.</p>
           </section>
-          <!-- <footer class="page__meta"></footer> -->
+          <section id="Awards">
+            <h2>Honors &amp; Awards</h2>
+            <p>China National Scholarship <i>2018</i></p>
+          </section>
         </div>
-      </article>
-    </div>
-<!-- 
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <div class="page__footer-copyright">&copy; <span id="current-year"></span> Fang LIU. Last updated: <span id="current-date"></span></div>
-            <div class="page__footer-copyright">Thanks for the templates from <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></div>
+
+        <section class="card visitors" id="Visitors">
+          <div class="section-heading">
+            <h2><i class="icon globe" aria-hidden="true"></i> Visitors</h2>
+            <a href="https://mapmyvisitors.com/web/1bzg7" target="_blank" rel="noopener">MapMyVisitors<i class="icon external" aria-hidden="true"></i></a>
           </div>
-        </div>
-        <a href="https://mapmyvisitors.com/web/1byma"  title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=XFyAgM2WN7ZutHi6Gna-Ums6wPQjWI3za5Yo9FmvQXU&cl=ffffff" /></a>
+          <div id="visitor-map"></div>
+          <!-- Dated fallback for offline previews and blocked widgets. Map based on Natural Earth. -->
+          <div class="snapshot">
+            <img src="img/home/visits-2026.webp" width="840" height="375" loading="lazy" alt="Visits in 2026 by country and region. Darker blue indicates more visits.">
+            <div>
+              <p><strong>1,701</strong> total pageviews</p>
+              <p><strong>1,241</strong> visits in 2026</p>
+              <p class="as-of">As of <time datetime="2026-12-17">December 17, 2026</time></p>
+            </div>
+          </div>
+        </section>
       </div>
-      
-    </div>
-  </footer> -->
+    </main>
 
-
-    <div class="page__footer">
-      <footer>
-        <!-- <div class="page__footer-copyright">&copy; <span id="current-year"></span> Fang LIU. Last updated: <span id="current-date"></span></div> -->
-        <div class="page__footer-copyright">Thanks for the templates from <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></div>
-      </footer>
-    </div>
-
-    
-    <div style="display: flex; justify-content: center;">
-      <div style="width: 300px; height: 190px;  margin-bottom: -100px;">
-        <!-- <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=300&t=n&d=lWcaaN2W18tnPGJKJtzN2DVZQXVt15bcWtd-PUy49fU'></script> -->
-        <!-- <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=tt&d=lWcaaN2W18tnPGJKJtzN2DVZQXVt15bcWtd-PUy49fU'></script> -->
-        <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=a&t=tt&d=lWcaaN2W18tnPGJKJtzN2DVZQXVt15bcWtd-PUy49fU'></script>
+    <footer>
+      <div class="container">
+        <span><i>&copy; Fang LIU</i></span>
+        <span>Inspired by <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener">academic-homepage</a></span>
       </div>
-    </div>
-
-    <!-- <script>
-      // Auto-update current year and date
-      document.addEventListener('DOMContentLoaded', function() {
-        const now = new Date();
-        const year = now.getFullYear();
-        const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
-          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-        const month = monthNames[now.getMonth()];
-        const day = now.getDate();
-        
-        document.getElementById('current-year').textContent = year;
-        document.getElementById('current-date').textContent = month + '. ' + day + ', ' + year;
-      });
-    </script> -->
+    </footer>
   </body>
 </html>
