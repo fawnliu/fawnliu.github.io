@@ -43,6 +43,7 @@
 }
 
 .icon { font: normal 1em/1 Icons; }
+.at::before { content: "\f1fa"; }
 .github::before { font-family: Brands; content: "\f09b"; }
 .linkedin::before { font-family: Brands; content: "\f08c"; }
 .bars::before { content: "\f279"; }
@@ -128,40 +129,32 @@ a:hover, button:hover { color: #0056b3; text-decoration: underline; }
   box-shadow: 0 2px 4px rgb(0 0 0 / 7.5%);
 }
 
-.home {
-  display: grid;
-  grid-template-columns: calc((100% + 30px) / 4 - 30px) minmax(0, 1fr);
-  gap: 30px;
-  align-items: start;
-  padding-top: 24px;
+.home { padding-top: 24px; }
+.profile { padding: 48px; }
+.identity { display: flow-root; }
+.portrait-link { float: right; margin: 0 0 32px 24px; }
+.portrait {
+  width: 200px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
 }
-.profile {
-  position: sticky;
-  top: 80px;
-  text-align: center;
-  padding: 24px 24px 16px;
-  font-size: 80%;
-}
-.portrait { width: 100%; margin: 0 auto 8px; }
-.identity h1 { font-size: 24px; margin-bottom: 8px; }
-.identity p { margin-inline: -4px; }
-.identity a { color: inherit; }
-.email { font-family: "Source Code Pro", monospace; overflow-wrap: anywhere; }
-.social {
+.identity h1 { font-size: 40px; font-weight: 400; margin-bottom: 8px; }
+.identity .affiliation { color: inherit; }
+.affiliation-logo { display: inline; vertical-align: -10%; margin-right: 2px; }
+.bio { margin-block: 16px; }
+.contact {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  margin: 8px 0;
-  font-size: 24px;
-  line-height: 1.2;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin-top: 16px;
+  border-top: 1px solid rgb(0 0 0 / 10%);
+  padding-top: 16px;
 }
-.social a { padding-inline: 4px; display: grid; place-items: center; height: 1.2em; }
-.social a:hover { text-decoration: none; }
-.content { display: grid; gap: 16px; min-width: 0; }
-.about { padding: 40px; }
-.about h2 { font-size: 28px; margin-bottom: 24px; }
-.about p { margin-bottom: 16px; }
+.contact a { white-space: nowrap; }
+.contact svg { vertical-align: -.125em; }
+.email { font-family: "Source Code Pro", monospace; }
+.content { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 16px; }
 .credentials {
   padding: 28px 32px;
   display: grid;
@@ -247,13 +240,11 @@ footer span + span { text-align: right; }
 }
 @media (max-width: 991px) {
   .site-header nav { width: 100%; }
-  .home { grid-template-columns: calc((100% + 30px) / 3 - 30px) minmax(0, 1fr); }
   .credentials { grid-template-columns: 1fr; }
 }
 @media (max-width: 767px) {
-  .home { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .profile { position: static; }
-  .portrait { width: 50%; border-radius: 50%; margin-bottom: 16px; }
+  .portrait-link { margin: 0 0 0 8px; }
+  .portrait { width: 48px; padding: 0; border: 0; border-radius: 50%; }
   .publication {
     display: block;
     position: relative;
@@ -267,6 +258,10 @@ footer span + span { text-align: right; }
   .preview img { height: 100%; object-fit: cover; }
   .snapshot { flex-direction: column; text-align: center; }
   .snapshot img { width: min(100%, 340px); }
+}
+@media (max-width: 359px) {
+  .profile { padding-inline: 28px; }
+  .contact a[href^="mailto:"] { white-space: normal; overflow-wrap: anywhere; }
 }
 @media (max-width: 575px) {
   .site-header nav { flex-wrap: wrap; }
