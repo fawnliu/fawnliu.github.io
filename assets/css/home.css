@@ -196,6 +196,16 @@ a:hover, button:hover { color: #0056b3; text-decoration: underline; }
 .publication h3 { font-size: 20px; font-weight: 400; margin-bottom: 4px; }
 .publication h3 a { color: inherit; }
 .authors { text-wrap: pretty; }
+.badge {
+  display: inline-block;
+  padding: .25em .6em;
+  line-height: 1;
+  vertical-align: baseline;
+  border-radius: 1em;
+  background: #28a745;
+  color: white;
+  font-style: normal;
+}
 .summary { color: var(--muted); }
 .resources { display: flex; flex-wrap: wrap; gap: 0 .25em; }
 .all-publications {
