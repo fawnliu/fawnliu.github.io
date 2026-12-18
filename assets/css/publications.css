@@ -32,18 +32,17 @@
 }
 
 .publication .preview { cursor: zoom-in; }
-.cite[hidden] { display: none; }
 
 dialog {
   border: none;
   color: var(--text);
   border-radius: 14px;
-  padding: 24px;
+  padding: 10px;
   box-shadow: 0 6px 40px #0c182633;
   max-width: calc(100% - 28px);
 }
 dialog::backdrop { background-color: #0e1b2bcc; }
-dialog form { display: flex; align-items: center; justify-content: space-between; }
+dialog form { display: flex; justify-content: end; margin-bottom: 8px; }
 .close {
   border-radius: 50%;
   background: #edf2f8;
@@ -54,12 +53,4 @@ dialog form { display: flex; align-items: center; justify-content: space-between
   height: 34px;
 }
 .close:hover { text-decoration: none; background: #dfe9f4; }
-#citation { width: 740px; }
-#citation pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f4f7fa; padding: 16px; font-size: 14px; }
-#copy { color: white; background: var(--blue); padding: 8px 14px; border-radius: 7px; }
-#figure { padding: 10px; }
-#figure form { justify-content: end; margin-bottom: 8px; }
 #figure img { max-height: 76vh; object-fit: contain; }
-@media (max-width: 640px) {
-  #citation { padding: 16px; }
-}
