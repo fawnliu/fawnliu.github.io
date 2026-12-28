@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamSearch: What to Search and When to Answer in Streaming Video</title>
+  <meta name="description" content="Explore a benchmark of 821 open-ended questions across 495 videos. Compare nine multimodal models with and without tools across three question types.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/symbol.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="project.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5m-11 5h8m-8 4h5"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+  </svg>
+  <header>
+    <nav class="width" aria-label="Main">
+      <a class="brand" href="#top"><img src="assets/symbol.svg" width="31" height="31" alt="">Stream<span>Search</span></a>
+      <div class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#statistics">Statistics</a>
+        <a href="#evaluation">Evaluation</a>
+        <a href="#results">Results</a>
+        <a href="#analysis">Analysis</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero width" aria-labelledby="title">
+      <h1 id="title"><span class="title-mark">Stream<span>Search</span><span class="skip">: </span></span>What to Search and When to Answer in Streaming Video</h1>
+      <div class="authors" aria-label="Authors">
+          <a href="https://scholar.google.com/citations?user=cBFup5QAAAAJ" target="_blank" rel="noopener">Fang Liu<sup>1</sup></a>
+          <a href="https://scholar.google.com/citations?user=jI0LxMoAAAAJ" target="_blank" rel="noopener">Huankang Guan<sup>1</sup></a>
+          <a href="https://scholar.google.com/citations?user=z7qS03sAAAAJ" target="_blank" rel="noopener">Peiwen Sun<sup>2</sup></a>
+          <a href="https://scholar.google.com/citations?user=2meBhbQAAAAJ" target="_blank" rel="noopener">Ke Xu<sup>3</sup></a>
+          <a href="https://scholar.google.com/citations?user=32ep5NUAAAAJ" target="_blank" rel="noopener">Yang Bo<sup>4</sup></a>
+          <a href="https://scholar.google.com/citations?user=5Ki41BAAAAAJ" target="_blank" rel="noopener">Dunyuan Xu<sup>2</sup></a>
+          <a href="https://scholar.google.com/citations?user=56UUeB8AAAAJ" target="_blank" rel="noopener">Xintong Guo<sup>4</sup></a>
+          <br class="author-break">
+          <a href="https://openreview.net/profile?id=~Shuhan_LI1" target="_blank" rel="noopener">Shuhan LI<sup>4</sup></a>
+          <a href="https://scholar.google.com/citations?user=mz-ccasAAAAJ" target="_blank" rel="noopener">Zhenqi He<sup>5</sup></a>
+          <a href="https://scholar.google.com/citations?user=eHWiGU8AAAAJ" target="_blank" rel="noopener">Yuhao LIU<sup>1</sup></a>
+          <a href="https://scholar.google.com/citations?user=HdnFJ5kAAAAJ" target="_blank" rel="noopener">Jinpeng Chen<sup>6</sup></a>
+          <a href="https://scholar.google.com/citations?user=C2iR3xUAAAAJ" target="_blank" rel="noopener">Gerhard Petrus Hancke<sup>1</sup></a>
+          <a href="https://scholar.google.com/citations?user=ADP-1goAAAAJ" target="_blank" rel="noopener">Rui Liu<sup>4,†</sup></a>
+          <a href="https://scholar.google.com/citations?user=KilQqKYAAAAJ" target="_blank" rel="noopener">Rynson WH Lau<sup>7,†</sup></a>
+      </div>
+      <div class="metadata">
+        <ol aria-label="Affiliations">
+          <li><sup>1</sup>City University of Hong Kong</li>
+          <li><sup>2</sup>The Chinese University of Hong Kong</li>
+          <li><sup>3</sup>University of Science and Technology of China</li>
+          <li><sup>4</sup>Huawei Technologies Ltd.</li>
+          <li><sup>5</sup>The Hong Kong University of Science and Technology</li>
+          <li><sup>6</sup>ModelBest</li>
+          <li><sup>7</sup>City University of Hong Kong (Dongguan)</li>
+        </ol>
+        <p><sup>†</sup> Corresponding authors.</p>
+      </div>
+      <div class="actions">
+        <a role="link" aria-disabled="true" title="arXiv link coming soon"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>arXiv</a>
+        <a href="https://huggingface.co/datasets/alisn/StreamSearch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#database"/></svg>Dataset</a>
+        <a href="https://github.com/fawnliu/StreamSearch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>GitHub</a>
+      </div>
+    </section>
+
+    <section id="abstract" class="tint">
+      <div class="width prose">
+        <h2>Abstract</h2>
+        <p>We introduce <strong>StreamSearch</strong>, a benchmark for deciding <em>what to search</em> and <em>when to answer</em> in a live audiovisual stream. Its 821 questions span 495 videos and three regimes. The identifying cue appears before the query (<strong>Backward</strong>), near it (<strong>Instant</strong>), or after it (<strong>Future</strong>).</p>
+        <p>We evaluate 12 multimodal models in 21 configurations. Models can inspect only the stream observed so far, and answers outside the response window receive zero credit. Across nine paired comparisons, enabling tools and their instructions increases the mean score by 15.56 points on a 100-point scale. The best overall score is 60.63.</p>
+        <p>On Future questions, the strongest model averages 85.93 points when it answers in time but does so on only 61.40% of questions. In a controlled study of 150 Future questions, giving Qwen3.5-27B the event time raises its score from 11.87 to 84.93. Providing the identifying cue as well raises it to 93.87. These results distinguish failures to respond at the right moment from failures to identify and verify the target.</p>
+      </div>
+    </section>
+
+    <section id="pipeline" class="width" aria-labelledby="benchmark">
+      <h2 id="benchmark">Dataset construction pipeline</h2>
+      <p class="prose">Each question needs two kinds of evidence. The video must reveal <strong>what to search for</strong>, and a web source must support <strong>the requested fact</strong>. We build and verify these links in four stages.</p>
+      <figure class="diagram pipeline">
+        <a href="assets/pipeline.webp" class="zoom" data-title="Benchmark construction" aria-label="Enlarge benchmark construction">
+          <img src="assets/pipeline.webp" width="3637" height="2489" loading="lazy" alt="Four stages of StreamSearch construction from video preprocessing and captioning to drafting, verification and tool replay.">
+          <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <figcaption>Figure 4 from the paper. The shortcut and answer-agreement checks varied by batch. <a href="assets/pipeline.webp" target="_blank" rel="noopener">View full resolution ↗</a></figcaption>
+      </figure>
+      <ol class="stages">
+        <li><h3>Prepare the video</h3><p>Detect shot boundaries at the original frame rate. Resample at 2 FPS and split each video into segments while preserving its timeline.</p></li>
+        <li><h3>Caption each shot</h3><p>Align visual details, on-screen text, speech, and sounds. Check the resulting captions against the original footage before drafting questions.</p></li>
+        <li><h3>Draft and verify</h3><p>Write questions around identifiable cues. Screen for ambiguity and answers visible in the stream, then independently verify the facts on the web.</p></li>
+        <li><h3>Replay tool calls</h3><p>Inspect the observed stream and search the web with the answer hidden. Repeat the calls in a fresh session to check whether the evidence can be retrieved again.</p></li>
+      </ol>
+      <h2 id="statistics">Dataset statistics</h2>
+      <figure class="diagram statistics">
+        <a href="assets/statistics.webp" class="zoom" data-title="Dataset statistics" aria-label="Enlarge dataset statistics">
+          <img src="assets/statistics.webp" width="3001" height="732" loading="lazy" alt="Distribution across seven video domains and three question types, along with video durations and temporal spans.">
+          <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <figcaption><strong>495 videos, 659 segments, 821 questions.</strong> Video duration averages 26.2 minutes. The median interval between the query and its evidence is 10 seconds. Future questions account for 55.5% of the benchmark.</figcaption>
+      </figure>
+    </section>
+
+    <section id="evaluation" class="tint">
+      <div class="width">
+        <h2>Evaluation protocol</h2>
+        <div class="protocol">
+          <div><h3>Stream access</h3><p>Direct Answer uses the observed stream without external tools. In the Agentic setting, models can also revisit earlier frames and speech, search by image, and look up facts online.</p></div>
+          <div><h3>Response timing</h3><p>Backward and Instant answers must arrive within two seconds of the question. For Future, the window spans two seconds on either side of the event. Timing uses the video clock.</p></div>
+          <div><h3>Answer quality</h3><p>GPT-5.5 scores in-window answers from 0 to 5 against the reference. Multiplying by 20 gives a score out of 100. Missing, late, early-only, and failed responses earn zero.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="width" id="results">
+      <h2>Experimental results</h2>
+      <p class="prose">All nine models shown here scored higher overall with tools. GPT-5.6-sol achieved the best Overall score of <strong>60.63</strong>. Select a question type to compare how each model’s score changes.</p>
+      <div class="controls">
+        <div class="metrics" role="group" aria-label="Compare scores by temporal regime">
+          <button aria-pressed="true">Overall</button>
+          <button aria-pressed="false">Backward</button>
+          <button aria-pressed="false">Instant</button>
+          <button aria-pressed="false">Future</button>
+        </div>
+        <div class="dataset"><p class="count" id="comparison" aria-live="polite">821 questions · 0–100 points</p>
+          <a id="export" download="StreamSearch-scores.csv" hidden>Download CSV <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+      </div>
+      <table>
+        <caption class="skip" id="metric-caption">Overall scores of 9 models</caption>
+        <thead><tr><th scope="col">Model</th><th scope="col" class="bars">Score out of 100</th><th scope="col" class="direct">Direct</th><th scope="col" class="agentic">Agentic</th><th scope="col">Change</th></tr></thead>
+        <tbody id="scores"></tbody>
+      </table>
+      <noscript>Enable JavaScript to compare model scores and download the results.</noscript>
+      <p class="footnote">All nine models chose when to answer Future questions in both settings.</p>
+      <details class="notes">
+        <summary>Scoring and comparison details</summary>
+        <div class="split">
+          <p>Only substantive answers inside the inclusive response window are graded. The Direct and Agentic settings differ in both the prompt and access to tools. Overall averages all 821 item scores, so the 456 Future questions carry the most weight.</p>
+          <p>All 18 configurations shown here cover the same items. Qwen3.5-27B and Qwen3.5-397B-A17B used revised wording for 100 questions. Other runs retained the earlier scores. Frame sampling and context management vary by model family.</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="analysis" class="width lined">
+      <h2>Timing and answer quality</h2>
+      <p class="prose">A model can find the right answer and still respond too early. On the 456 Future questions, JoyAI-VL-Interaction answered in time more often than GPT-5.6-sol. GPT-5.6-sol earned a higher score because its timely answers were more accurate.</p>
+        <figure class="breakdown">
+          <figcaption>Agentic scores on 456 Future questions</figcaption>
+          <div><h3>GPT-5.6-sol</h3><p><span>61.40%<small>In window</small></span> × <span>85.93<small>Mean if on time</small></span> ≈ <span>52.76<small>Future score</small></span></p></div>
+          <div><h3>JoyAI-VL-Interaction</h3><p><span>76.97%<small>In window</small></span> × <span>41.03<small>Mean if on time</small></span> ≈ <span>31.58<small>Future score</small></span></p></div>
+        </figure>
+      <p class="prose">In a separate test on 150 Future questions, Qwen3.5-27B scored <strong>11.87</strong> when deciding when to speak. Supplying the event time raised the score to <strong>84.93</strong>. Giving the model the identifying cue as well raised it to <strong>93.87</strong>. This test used a fresh state at each step, so its scores are specific to that setting.</p>
+      <h2>Observation budget and thinking mode</h2>
+      <figure class="diagram budget">
+        <a href="assets/budget.webp" class="zoom" data-title="Observation budget and thinking mode" aria-label="Enlarge observation budget and thinking mode">
+          <img src="assets/budget.webp" width="2997" height="770" loading="lazy" alt="Qwen3.5-27B scores by window size, frame rate, and thinking mode for Backward, Instant, Future and Overall.">
+          <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <figcaption><strong>Controlled study on 270 questions.</strong> Expanding the context from 30 to 120 seconds improves Backward scores from 39.05 to 70.00. Future scores change by less than two points across the three window lengths.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <div class="width">
+      <a class="brand" href="#top">Stream<span>Search</span></a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog id="preview" aria-labelledby="preview-name">
+    <div class="tools">
+      <strong id="preview-name"></strong>
+      <button id="magnify" aria-pressed="false">Zoom in</button>
+      <button id="dismiss" aria-label="Close figure" autofocus>×</button>
+    </div>
+    <div class="viewport"><img id="detail" alt=""></div>
+  </dialog>
+</body>
+</html>
