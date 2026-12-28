@@ -85,7 +85,11 @@
       <p class="prose">Each question needs two kinds of evidence. The video must reveal <strong>what to search for</strong>, and a web source must support <strong>the requested fact</strong>. We build and verify these links in four stages.</p>
       <figure class="diagram pipeline">
         <a href="assets/pipeline.webp" class="zoom" data-title="Benchmark construction" aria-label="Enlarge benchmark construction">
-          <img src="assets/pipeline.webp" width="3637" height="2489" loading="lazy" alt="Four stages of StreamSearch construction from video preprocessing and captioning to drafting, verification and tool replay.">
+          <picture>
+            <source type="image/avif" media="(max-width: 660px)" srcset="assets/pipeline-768.avif" width="768" height="526">
+            <source type="image/avif" srcset="assets/pipeline-1440.avif">
+            <img src="assets/pipeline-1440.webp" width="1440" height="986" loading="lazy" decoding="async" alt="Four stages of StreamSearch construction from video preprocessing and captioning to drafting, verification and tool replay.">
+          </picture>
           <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
         </a>
         <figcaption>Figure 4 from the paper. The shortcut and answer-agreement checks varied by batch. <a href="assets/pipeline.webp" target="_blank" rel="noopener">View full resolution ↗</a></figcaption>
@@ -99,7 +103,11 @@
       <h2 id="statistics">Dataset statistics</h2>
       <figure class="diagram statistics">
         <a href="assets/statistics.webp" class="zoom" data-title="Dataset statistics" aria-label="Enlarge dataset statistics">
-          <img src="assets/statistics.webp" width="3001" height="732" loading="lazy" alt="Distribution across seven video domains and three question types, along with video durations and temporal spans.">
+          <picture>
+            <source type="image/avif" media="(max-width: 660px)" srcset="assets/statistics-768.avif" width="768" height="188">
+            <source type="image/avif" srcset="assets/statistics-1440.avif">
+            <img src="assets/statistics-1440.webp" width="1440" height="352" loading="lazy" decoding="async" alt="Distribution across seven video domains and three question types, along with video durations and temporal spans.">
+          </picture>
           <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
         </a>
         <figcaption><strong>495 videos, 659 segments, 821 questions.</strong> Video duration averages 26.2 minutes. The median interval between the query and its evidence is 10 seconds. Future questions account for 55.5% of the benchmark.</figcaption>
@@ -159,7 +167,11 @@
       <h2>Observation budget and thinking mode</h2>
       <figure class="diagram budget">
         <a href="assets/budget.webp" class="zoom" data-title="Observation budget and thinking mode" aria-label="Enlarge observation budget and thinking mode">
-          <img src="assets/budget.webp" width="2997" height="770" loading="lazy" alt="Qwen3.5-27B scores by window size, frame rate, and thinking mode for Backward, Instant, Future and Overall.">
+          <picture>
+            <source type="image/avif" media="(max-width: 660px)" srcset="assets/budget-768.avif" width="768" height="198">
+            <source type="image/avif" srcset="assets/budget-1440.avif">
+            <img src="assets/budget-1440.webp" width="1440" height="370" loading="lazy" decoding="async" alt="Qwen3.5-27B scores by window size, frame rate, and thinking mode for Backward, Instant, Future and Overall.">
+          </picture>
           <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
         </a>
         <figcaption><strong>Controlled study on 270 questions.</strong> Expanding the context from 30 to 120 seconds improves Backward scores from 39.05 to 70.00. Future scores change by less than two points across the three window lengths.</figcaption>
