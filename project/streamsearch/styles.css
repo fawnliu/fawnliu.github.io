@@ -88,7 +88,7 @@ body:has(dialog[open]) { overflow: hidden; }
 #dismiss { font-size: 24px; width: 36px; color: var(--ink); }
 .viewport { max-height: calc(95dvh - 58px); overflow: auto; overscroll-behavior: contain; }
 #detail { max-width: 97vw; max-height: calc(95dvh - 58px); cursor: zoom-in; }
-.magnified #detail { max-width: none; max-height: none; cursor: zoom-out; }
+.magnified #detail { width: var(--original-width); max-width: none; max-height: none; cursor: zoom-out; }
 
 .protocol { display: grid; grid-template-columns: repeat(3,1fr); gap: 4%; }
 .protocol h3 { color: var(--teal); margin: 6px 0 9px; }

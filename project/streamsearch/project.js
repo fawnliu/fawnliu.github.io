@@ -60,11 +60,22 @@ for (const link of document.querySelectorAll(".zoom")) {
   link.addEventListener("click", event => {
     if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
-    detail.src = link.href;
-    detail.alt = link.querySelector("img").alt;
+    const image = link.querySelector("img");
+    const source = image.currentSrc || image.src;
+    detail.style.setProperty("--original-width", image.getAttribute("width") + "px");
+    detail.src = source;
+    detail.alt = image.alt;
     byId("preview-name").textContent = link.dataset.title;
     preview.showModal();
     setZoom(false);
+    if (source !== link.href) {
+      // Keep the cached preview visible during a slow or failed full-size request.
+      const original = new Image();
+      original.onload = () => {
+        if (preview.open && detail.src === source) detail.src = original.src;
+      };
+      original.src = link.href;
+    }
   });
 }
 byId("dismiss").addEventListener("click", () => preview.close());
