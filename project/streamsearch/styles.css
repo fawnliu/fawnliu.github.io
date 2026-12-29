@@ -145,6 +145,9 @@ footer .brand { margin-right: auto; }
   a, button, .zoom span { transition: background-color .16s, color .16s, opacity .16s; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+@media (min-width: 960px) and (max-width: 1024px) {
+  .hero { width: 96%; }
+}
 @media (max-width: 970px) {
   .nav-links { gap: 15px; }
   .nav-links a { font-size: 13px; }
